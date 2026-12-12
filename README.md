@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Career Architect AI
 
-# Run and deploy your AI Studio app
+Web platform powered by the Gemini API to assess profession resilience against AI-driven automation (benchmarked against OECD and WEF criteria) and simulate structured career transition pathways.
 
-This contains everything you need to run your app locally.
+## Key Features
+- **AI Automation Resilience Assessment:** Evaluates role exposure and task resilience using OECD and World Economic Forum (WEF) criteria.
+- **Career Transition Path Simulator:** Maps alternative career trajectories with estimated risk levels and salary projections.
+- **Interactive Dashboard:** Exports structured analysis results into an interactive React + TypeScript interface.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1C20i_huMOBzKmKjV8VqILLTcf-u-iI77
+## Tech Stack
+- **Frontend:** React, TypeScript, Vite
+- **AI Integration:** Google Gemini API (`@google/genai`)
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Set `API_KEY` (your Gemini API key) in `.env.local`.
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Author
+
+**Mário Copotoiu** · Management Student @ Universidade Lusófona do Porto  
+GitHub: [@maryum2706](https://github.com/maryum2706) · LinkedIn: [Mário Copotoiu](https://www.linkedin.com/in/mario-copotoiu-2380a6387/)
